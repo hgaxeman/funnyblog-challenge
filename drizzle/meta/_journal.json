@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798025201305,
+      "tag": "0000_tiresome_crystal",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798107526768,
+      "tag": "0001_famous_silk_fever",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798108789722,
+      "tag": "0002_perfect_the_call",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798628190736,
+      "tag": "0003_shiny_cobalt_man",
+      "breakpoints": true
+    }
+  ]
+}
